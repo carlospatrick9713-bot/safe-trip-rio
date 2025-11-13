@@ -1,0 +1,23 @@
+[
+  {
+    "id": "p1",
+    "title": "P\u00e3o de A\u00e7\u00facar",
+    "desc": "Mirante famoso",
+    "latitude": -22.9486,
+    "longitude": -43.1566
+  },
+  {
+    "id": "p2",
+    "title": "Copacabana",
+    "desc": "Praia famosa",
+    "latitude": -22.9711,
+    "longitude": -43.1822
+  },
+  {
+    "id": "p3",
+    "title": "Jardim Bot\u00e2nico",
+    "desc": "Parque",
+    "latitude": -22.9676,
+    "longitude": -43.2235
+  }
+]

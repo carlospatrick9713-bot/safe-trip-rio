@@ -1,0 +1,14 @@
+{
+  "appName": "Safe trip Rio de Janeiro",
+  "mapTitle": "Mapa Interativo",
+  "layers": "Camadas: Segurança • Turismo • POIs",
+  "activateAlerts": "Ativar alertas",
+  "export": "Exportar",
+  "safeRoute": "Rota Segura para Pão de Açúcar",
+  "report": "Reportar agora",
+  "nextAlerts": "Próximos alertas",
+  "suggestions": "Sugestões seguras",
+  "area_safe": "Área Segura",
+  "area_attention": "Área de Atenção",
+  "area_danger": "Área de Risco"
+}

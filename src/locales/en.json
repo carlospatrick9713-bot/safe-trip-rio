@@ -1,0 +1,14 @@
+{
+  "appName": "Safe trip Rio de Janeiro",
+  "mapTitle": "Interactive Map",
+  "layers": "Layers: Safety • Tourism • POIs",
+  "activateAlerts": "Activate alerts",
+  "export": "Export",
+  "safeRoute": "Safe Route to Sugarloaf",
+  "report": "Report now",
+  "nextAlerts": "Next alerts",
+  "suggestions": "Safe suggestions",
+  "area_safe": "Safe area",
+  "area_attention": "Attention area",
+  "area_danger": "Danger area"
+}
